@@ -1,0 +1,8 @@
+__pycache__/
+.DS_Store
+.ipynb_checkpoints/
+data/
+runs/
+cifar-10-batches-py/
+*.tar.gz
+cifar10_resnet18.pth
